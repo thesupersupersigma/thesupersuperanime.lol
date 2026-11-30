@@ -3,7 +3,7 @@
 # x86-64 CPU (no AVX needed) and on arm64. Configured entirely by env at runtime: one image for every self-hoster.
 
 FROM node:26-bookworm-slim AS build
-RUN npm install -g pnpm@11.13.0
+RUN npm install -g pnpm@11.29.0
 WORKDIR /src
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml prisma.config.ts ./
 COPY prisma prisma
